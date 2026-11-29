@@ -1,7 +1,7 @@
 [
  {
   "season": "2016-17",
-  "leaguePosition": 1,
+  "leaguePosition": null,
   "leagueNote": null,
   "points": null,
   "manager": "Rui Vitória",
@@ -11,7 +11,7 @@
  },
  {
   "season": "2017-18",
-  "leaguePosition": 2,
+  "leaguePosition": null,
   "leagueNote": null,
   "points": null,
   "manager": "Rui Vitória",
@@ -21,7 +21,7 @@
  },
  {
   "season": "2018-19",
-  "leaguePosition": 1,
+  "leaguePosition": null,
   "leagueNote": null,
   "points": null,
   "manager": "Rui Vitória → Bruno Lage",
@@ -31,7 +31,7 @@
  },
  {
   "season": "2019-20",
-  "leaguePosition": 2,
+  "leaguePosition": null,
   "leagueNote": null,
   "points": null,
   "manager": "Bruno Lage → Nélson Veríssimo",
@@ -41,7 +41,7 @@
  },
  {
   "season": "2020-21",
-  "leaguePosition": 3,
+  "leaguePosition": null,
   "leagueNote": null,
   "points": null,
   "manager": "Jorge Jesus",
@@ -51,7 +51,7 @@
  },
  {
   "season": "2021-22",
-  "leaguePosition": 3,
+  "leaguePosition": null,
   "leagueNote": null,
   "points": null,
   "manager": "Jorge Jesus → Nélson Veríssimo",
@@ -91,7 +91,7 @@
  },
  {
   "season": "2025-26",
-  "leaguePosition": 3,
+  "leaguePosition": null,
   "leagueNote": null,
   "points": null,
   "manager": "Bruno Lage → José Mourinho",
@@ -101,7 +101,7 @@
  },
  {
   "season": "2026-27",
-  "leaguePosition": 2,
+  "leaguePosition": null,
   "leagueNote": null,
   "points": null,
   "manager": "Marco Silva",
