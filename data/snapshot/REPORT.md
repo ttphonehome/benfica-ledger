@@ -1,6 +1,6 @@
 ## Benfica data refresh
 
-As of 2026-12-03. API requests this run: 1, 99 left today.
+As of 2026-12-04. API requests this run: 1, 99 left today.
 
 | Season | Source |
 | --- | --- |
