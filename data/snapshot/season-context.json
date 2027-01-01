@@ -61,13 +61,13 @@
  },
  {
   "season": "2022-23",
-  "leaguePosition": 1,
+  "leaguePosition": null,
   "leagueNote": null,
-  "points": 87,
+  "points": null,
   "manager": "Roger Schmidt",
-  "goalsFor": 82,
-  "goalsAgainst": 20,
-  "competitions": "UEFA Champions League · Primeira Liga · Taça de Portugal · Taça da Liga"
+  "goalsFor": null,
+  "goalsAgainst": null,
+  "competitions": "Primeira Liga · Taça de Portugal · Taça da Liga · Champions League"
  },
  {
   "season": "2023-24",
