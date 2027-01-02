@@ -1,6 +1,6 @@
 ## Benfica data refresh
 
-As of 2027-01-01. API requests this run: 7, 99 left today.
+As of 2027-01-02. API requests this run: 6, 99 left today.
 
 | Season | Source |
 | --- | --- |
@@ -45,7 +45,6 @@ Rows: playerSeasons 380, transfers 622, injuries 24, managers 9, presidents 2, u
 - API error for transfers all: Your account is suspended, check on https://dashboard.api-football.com. (using cache)
 - API error for coachs all: Your account is suspended, check on https://dashboard.api-football.com. (using cache)
 - API error for players 2023: Your account is suspended, check on https://dashboard.api-football.com.
-- API plan does not cover players 2022: Free plans do not have access to this season, try from 2023 to 2025.
 - API error for trophies 10: Your account is suspended, check on https://dashboard.api-football.com. (using cache)
 - API error for trophies 57: Your account is suspended, check on https://dashboard.api-football.com. (using cache)
 - API error for trophies 2213: Your account is suspended, check on https://dashboard.api-football.com. (using cache)
